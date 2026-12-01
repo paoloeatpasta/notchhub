@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSCalendarsUsageDescription</key>
+	<string>NotchHub mostra i tuoi eventi di oggi nell'hub del notch.</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>NotchHub puo' leggere promemoria e attivita'.</string>
+	<key>NSUserNotificationsUsageDescription</key>
+	<string>NotchHub usa le notifiche per avvisarti quando scade il timer.</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>NotchHub esegue le scorciatoie che scegli dall'hub.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>NotchHub usa la webcam solo per lo specchietto nell'hub.</string>
+</dict>
+</plist>
